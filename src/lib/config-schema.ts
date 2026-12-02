@@ -128,6 +128,7 @@ function validGames(value: unknown): boolean {
     && isString(game.description)
     && typeof game.enabled === 'boolean'
     && optionalString(game.seoTitle)
+    && optionalString(game.heading)
     && optionalString(game.metaDescription)
     && optionalString(game.intro)
     && optionalString(game.seoContent)

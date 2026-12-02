@@ -120,7 +120,7 @@ const interestCount = GameTag ? 0 : await getInterest(game.slug)
         <div data-type="pt-game">
           <div data-type="pt-header">
             <div data-type="pt-titlebar">
-              <h1>{game.title}</h1>
+              <h1>{game.heading ?? game.title}</h1>
               <span data-type="pt-badge">exact, never sampled</span>
             </div>
             <div data-type="project-description" set:html={gameIntroHtml} />
@@ -146,7 +146,7 @@ const interestCount = GameTag ? 0 : await getInterest(game.slug)
     )}
     {GameTag && slug !== 'poker-trainer' && (
       <GameTag data-game={game.slug}>
-        <h1>{game.title}</h1>
+        <h1>{game.heading ?? game.title}</h1>
         <div data-type="project-description" set:html={gameIntroHtml} />
       </GameTag>
     )}
@@ -154,7 +154,7 @@ const interestCount = GameTag ? 0 : await getInterest(game.slug)
   )}
   {!GameTag && (
     <>
-      <h1>{game.title}</h1>
+      <h1>{game.heading ?? game.title}</h1>
       <p data-type="coming-soon">Not playable yet — being built</p>
       <div data-type="project-description" set:html={gameIntroHtml} />
 
