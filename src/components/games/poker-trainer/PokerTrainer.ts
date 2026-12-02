@@ -634,6 +634,9 @@ class PokerTrainerGame extends HTMLElement {
     this.history = ptLoadHistory()
     const savedFilter = lsGet('pt:filter')
     this.filter = PT_FILTERS.find(f => f.id === savedFilter)?.id ?? 'all'
+    // The server renders the h1 and intro from the game config (heading, intro); keep them, so search
+    // engines and readers see that text rather than this fallback.
+    const serverHeader = this.querySelector('[data-type="pt-header"]')
 
     this.innerHTML = `
       <div data-type="pt-game">
@@ -656,6 +659,7 @@ class PokerTrainerGame extends HTMLElement {
         <section data-type="pt-panel" data-panel="learn"></section>
       </div>
     `
+    if (serverHeader) this.querySelector('[data-type="pt-header"]')!.replaceWith(serverHeader)
 
     this.querySelector('[data-type="pt-tabs"]')!.addEventListener('click', event => {
       const button = (event.target as HTMLElement).closest<HTMLElement>('[data-mode]')
