@@ -47,12 +47,23 @@ Anyone who has the URL can read its requests, so do not share it, and do not sen
     description: 'Preview how a URL unfurls in Slack, X and iMessage — and lint its Open Graph tags.',
     status: 'live',
     seoTitle: 'Twitter (X) Link Preview Checker & Tester — Link Peek',
+    heading: 'Link Peek: Twitter (X) Link Preview Checker',
     metaDescription: 'Twitter link preview checker: paste a URL to see how it looks on X, Slack and iMessage, and find missing or wrong Open Graph and Twitter Card tags.',
     keywords: 'link preview checker, open graph checker, og tag tester, twitter card validator, unfurl preview, social share preview, og:image checker, meta tag preview, slack link preview, imessage link preview, link unfurler, opengraph debugger, social card preview, og debugger, check open graph tags, preview link before sharing, twitter card preview, facebook debugger alternative',
     intro: 'A free link preview checker. Paste a URL to see how it will look when you share it on X (Twitter), Slack and iMessage, and to find missing or wrong Open Graph and Twitter Card tags.',
     seoContent: `## What is a link preview?
 
 When you paste a link into X (Twitter), Slack or iMessage, the app fetches the page and reads a few meta tags in its head, mainly Open Graph and Twitter Card tags. It uses them to build the title, description and image shown under the link. Link Peek shows you that preview before you share the link.
+
+## How X (Twitter) builds a link preview
+
+X shows a card only when the page has a twitter:card tag. Its value picks the layout: summary puts a small square image beside the title, and summary_large_image puts a wide image above it. For each part of the card, X reads its own tag first and falls back to the Open Graph one:
+
+- Title: twitter:title, then og:title, then the page title.
+- Description: twitter:description, then og:description, then the meta description.
+- Image: twitter:image, then og:image.
+
+A wide card image looks right at about 1.91 to 1, such as 1200 by 630 pixels, and needs a full https address. X's own Card Validator no longer shows a preview, so Link Peek draws the X card from these same rules.
 
 ## How to check a link
 
@@ -62,7 +73,7 @@ When you paste a link into X (Twitter), Slack or iMessage, the app fetches the p
 
 ## Good to know
 
-X reads its own twitter: tags first, and shows no card at all if twitter:card is missing. Apps also keep an old preview for a while, so a link you already shared may still look wrong after you fix the tags. Only public web addresses can be checked.`,
+Apps keep an old preview for a while, so a link you already shared may still look wrong after you fix the tags. Only public web addresses can be checked.`,
   },
   {
     slug: 'dns-sightline',

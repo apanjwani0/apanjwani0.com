@@ -4,6 +4,8 @@ export interface Game {
   description: string
   enabled: boolean
   seoTitle?: string
+  /** The page's h1 when it should say more than the title (the title stays the name on cards and breadcrumbs). */
+  heading?: string
   metaDescription?: string
   intro?: string
   seoContent?: string
@@ -32,9 +34,10 @@ export const games: Game[] = [
     "enabled": true,
     "interactive": true,
     "seoTitle": "Holdem Odds Calculator & Pot Odds Trainer — Poker Trainer",
-    "metaDescription": "Free Hold'em odds calculator and poker equity trainer. Get exact equity and pot odds against a hand or a range, then practise real spots.",
-    "keywords": "free poker trainer, free online poker trainer, poker trainer online, texas holdem poker trainer, poker odds calculator free, quant interview poker prep, jane street poker interview, sig poker interview, pot odds calculator, poker equity calculator, poker expected value drill, exact holdem odds, holdem equity, poker math trainer",
-    "intro": "A free Hold'em odds calculator and poker equity trainer. Work out your exact equity and pot odds against a hand or a range, or practise a spot and see every number behind the decision.",
+    "heading": "Poker Trainer: Hold'em Odds and Pot Odds Calculator",
+    "metaDescription": "Free Hold'em odds calculator and pot odds calculator. Get your exact equity against a hand or a range, the equity you need to call, then practise real spots.",
+    "keywords": "free poker trainer, free online poker trainer, poker trainer online, texas holdem poker trainer, poker odds calculator free, quant interview poker prep, jane street poker interview, sig poker interview, pot odds calculator, pot odds trainer, holdem odds calculator, hold'em odds calculator, hold em odds calculator, holdem calculator, texas holdem calculator, poker equity calculator, poker expected value drill, exact holdem odds, holdem equity, poker math trainer",
+    "intro": "A free Hold'em odds calculator and pot odds calculator. Work out your exact equity against a hand or a range, see the equity you need to call, or practise a spot and see every number behind the decision.",
     "features": [
       "Seven situations: single raised pots, three-bet pots, all-in shoves, multiway pots, river bets and a raise against your own bet",
       "Opponent ranges that narrow with bet size, from a third of the pot to a 2.5× overbet",
@@ -44,7 +47,7 @@ export const games: Game[] = [
       "Share a spot by link and see your accuracy by situation, kept only in your browser",
       "100% free client-side execution with zero ads or tracking"
     ],
-    "seoContent": "## What this is\n\nPoker Trainer does two jobs in your browser. The Run the numbers tab is a Hold'em odds calculator: it gives your exact equity, which is your share of the pot on average, against one hand or a range of hands. The Play a spot tab deals you a real situation and checks your decision.\n\n## How to use the odds calculator\n\n1. Open the Run the numbers tab and pick your two cards, then the board cards if there are any (three, four or five).\n2. Choose whether they hold a specific hand or a range of hands, then pick the hand or the range.\n3. Read your equity. Below it, enter the pot and the amount to call to see the pot odds, and compare the two.\n\n## Good to know\n\nEvery count is exact, never a random sample. If a spot is too big to count in your browser, the page tells you so and asks for more board cards instead of guessing. The trainer grades the immediate expected value of your choice. It is not a solver, so it does not claim to know the perfect strategy."
+    "seoContent": "## What this is\n\nPoker Trainer does two jobs in your browser. The Run the numbers tab is a Texas Hold'em odds calculator (Hold'em is also written holdem or hold em): it gives your exact equity, which is your share of the pot on average, against one hand or a range of hands. The Play a spot tab deals you a real situation and checks your decision.\n\n## How to use the odds calculator\n\n1. Open the Run the numbers tab and pick your two cards, then the board cards if there are any (three, four or five).\n2. Choose whether they hold a specific hand or a range of hands, then pick the hand or the range.\n3. Read your equity. Below it, enter the pot and the amount to call to see the pot odds, and compare the two.\n\n## How to work out pot odds\n\nPot odds tell you how much equity a call needs to break even. Add the amount you must call to the pot, which already holds their bet, then divide the call by that total. The answer is your break-even equity.\n\nFor example, the pot was 100 and they bet 50, so the pot before your call is 150. You must call 50, the pot after your call is 200, and 50 ÷ 200 = 25%. If your equity is above 25%, calling wins chips on average. If it is below, folding loses less.\n\nThe calculator does this sum for you. Under your equity, the Should you call? box takes the pot before your call and the amount to call, and shows your break-even equity next to the equity you have.\n\n## Good to know\n\nEvery count is exact, never a random sample. If a spot is too big to count in your browser, the page tells you so and asks for more board cards instead of guessing. The trainer grades the immediate expected value of your choice. It is not a solver, so it does not claim to know the perfect strategy."
   },
   {
     "slug": "2048",

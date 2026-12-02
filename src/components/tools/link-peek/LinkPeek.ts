@@ -70,10 +70,12 @@ class LinkPeekTool extends HTMLElement {
   private lastInput = ''
 
   connectedCallback() {
+    // The page renders the h1 from the tool's config (`heading`); keep it rather than a second copy here.
+    const heading = this.querySelector('h1')?.textContent?.trim() || 'Link Peek'
     this.innerHTML = `
       <div data-type="tool-page" data-tool="link-peek">
         <div data-type="tool-header">
-          <h1>Link Peek</h1>
+          <h1>${lpEsc(heading)}</h1>
           <p>Paste a URL and see how it will unfurl in Slack, X and iMessage <em>before</em> you share it. The page is fetched server-side as the bot of your choice — sites serve different tags to Slackbot than to a browser — and its Open Graph and Twitter-card tags are read the way each platform reads them, fallbacks and all. A lint pass then lists what is missing or wrong: no <code>og:image</code>, a relative image URL, a title that will truncate, declared dimensions that do not match the real file. Copy a corrected meta snippet when it is done.</p>
         </div>
 
