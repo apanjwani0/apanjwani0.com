@@ -22,14 +22,14 @@
     "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
-    "@astrojs/node": "^11.1.12",
+    "@astrojs/node": "^11.1.15",
     "@types/cytoscape": "^3.31.0",
-    "astro": "^7.4.7",
+    "astro": "^7.4.14",
     "cytoscape": "^3.35.0",
-    "dompurify": "^3.4.12",
+    "dompurify": "^3.5.1",
     "gifenc": "^1.0.3",
     "html2canvas": "^1.4.1",
-    "marked": "^18.1.2",
+    "marked": "^18.4.0",
     "web-vitals": "^6.2.3"
   },
   "overrides": {
@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/cloudflare": "^14.4.8",
+    "@astrojs/cloudflare": "^14.4.10",
     "@types/node": "^25.5.0",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
