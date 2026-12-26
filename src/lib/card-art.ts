@@ -107,6 +107,10 @@ export const CARD_ART: Record<string, { hue: string; svg: string }> = {
     hue: 'sky',
     svg: `<rect x="12" y="28" width="24" height="16" rx="2"/><path d="M8 48H40"/><path d="M36 36H52M68 36H78M94 36H112"/><circle class="a" cx="60" cy="36" r="6"/><circle class="a" cx="86" cy="36" r="6"/><path d="M36 30Q80 2 124 28"/><rect x="118" y="20" width="30" height="12" rx="2"/><rect x="118" y="38" width="30" height="12" rx="2"/><circle class="d" cx="126" cy="26" r="1.8"/><circle class="d" cx="126" cy="44" r="1.8"/>`,
   },
+  'yyyy-vs-yyyy-week-year': {
+    hue: 'rose',
+    svg: `<rect x="40" y="14" width="80" height="48" rx="4"/><path d="M40 26H120M40 44H120M60 26V62M80 26V62M100 26V62M56 9V18M104 9V18"/><rect class="f" x="80" y="44" width="40" height="18"/><rect class="a" x="80" y="44" width="40" height="18" rx="2"/><circle class="d" cx="90" cy="53" r="2"/><circle class="d" cx="110" cy="53" r="2"/>`,
+  },
   'which-diagram-to-draw': {
     hue: 'teal',
     svg: `<rect x="12" y="28" width="32" height="16" rx="3"/><path class="a" d="M80 20L100 36L80 52L60 36Z"/><rect x="116" y="28" width="32" height="16" rx="3"/><path d="M44 36H60m-5-4 5 4-5 4M100 36H116m-5-4 5 4-5 4M80 52V62"/><circle class="d" cx="80" cy="64" r="2.4"/>`,
