@@ -39,6 +39,7 @@ export const EMBED_TAGS: Record<string, string> = {
   // embedded in an article, which is why EMBED_TAGS is the wider list.
   'diagram-atlas': 'diagram-atlas-figure',
   'internet-atlas': 'internet-atlas-figure',
+  'week-year': 'week-year-figure',
   // A tool mounted as an article's figure (the "unable to get local issuer certificate" article).
   'chainsaw': 'chainsaw-tool',
 }
@@ -70,6 +71,7 @@ export const EMBED_MODULES: Record<string, string> = {
   'deep-shore': 'components/games/deep-shore/DeepShore.ts',
   'diagram-atlas': 'components/games/diagram-atlas/DiagramAtlas.ts',
   'internet-atlas': 'components/games/internet-atlas/InternetAtlas.ts',
+  'week-year': 'components/games/week-year/WeekYear.ts',
   'chainsaw': 'components/tools/chainsaw/Chainsaw.ts',
 }
 
@@ -86,7 +88,7 @@ export const EMBED_MODULES: Record<string, string> = {
  * on a timer. `security:smoke` derives this set from the components' own sources
  * in both directions, so it cannot drift from what they actually render.
  */
-export const EMBED_NO_CHROME: ReadonlySet<string> = new Set(['diagram-atlas', 'internet-atlas'])
+export const EMBED_NO_CHROME: ReadonlySet<string> = new Set(['diagram-atlas', 'internet-atlas', 'week-year'])
 
 /**
  * The tag to mount for a slug, or undefined when nothing is wired.
@@ -139,6 +141,7 @@ export const EMBED_STYLES: Record<string, readonly string[]> = {
     'components/games/diagram-atlas/diagram-atlas.css',
     'components/games/internet-atlas/internet-atlas.css',
   ],
+  'week-year': [GAMES_COMMON, 'components/games/week-year/week-year.css'],
   // A tool's floor is tools-common.css, not the games one.
   'chainsaw': ['components/tools/tools-common.css', 'components/tools/chainsaw/chainsaw.css'],
 }

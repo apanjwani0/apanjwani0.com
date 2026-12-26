@@ -63,3 +63,6 @@ own chrome and runs the same `mountGame()` dispatch `/games/[slug]` uses.
   two into one engine if a third figure arrives). Its example addresses come
   only from the documentation ranges, and it never names the host. All
   asserted, like the Diagram Atlas.
+- `week-year` (`src/components/games/week-year/`) is the date checker for `/learnings/yyyy-vs-yyyy-week-year`: the default
+  view checks one date, `strip` shows 25 December to 5 January. The rules live in `week-year-rules.ts`, in UTC, and
+  `scripts/smoke/week-year.mjs` recomputes every day to 2036 by another method and holds the article's table to it.
